@@ -1,12 +1,5 @@
-local a = "carlos edoardo"
-local b = "marcous"
-print(a .. "\n" .. b)
-local b = string.gsub(a, "carlos", "marcous")
-print(b)
-local linha = io.read()
-local numero = tonumber(linha)
-if numero == nil then
-  error(line .." não é número, porra")
-else 
-  print(numero*2)
+local a = {}
+for i = 1, 500 do a[i] = i*2
+end
+for i = 1, 500 do print(a[i]) 
 end
