@@ -1,11 +1,6 @@
-function fatorial (n)
-  if n <= 0 then
-    return 1
-  else
-    return n * fatorial(n-1)
-  end
+function imprima (n)
+  print(n)
 end
-print("escolha um número")
-local a = io.read("*n")
-print(fatorial(a))
+a = 3.5E-30
+imprima(a/3.5E-31)
 
