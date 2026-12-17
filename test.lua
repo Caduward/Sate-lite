@@ -1,5 +1,9 @@
-local a = {}
-for i = 1, 500 do a[i] = i*2
+for d = 2, 10 do 
+local r = 128/d
+print("por", d, "resulta em", r)
+local t = (tostring(r))
+print(#t)
+if (#t) > 4 then break
+  end
 end
-for i = 1, 500 do print(a[i]) 
-end
+print(127/2e-1)
